@@ -1,0 +1,10 @@
+{
+  "name": "trunk-maze-validator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/algorithm-tests.mjs",
+    "serve": "python3 -m http.server 5173"
+  }
+}
